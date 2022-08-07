@@ -1,0 +1,5 @@
+The unit is used to provide some control over launched child processes.
+
+The idea is to let the process run to the end and collect the resulting information about the run.
+
+The resulting information is available in TRunResult record. However it's expected that the "result" might be requested WHILE the process is still running.
