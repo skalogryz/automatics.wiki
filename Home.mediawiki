@@ -5,3 +5,5 @@ The intent of the library is to help automate some processes:
 
 ==Testing==
 The needed tool is to run command-line utilities and compare the produced results with the expected values.
+
+There are likely many other tools already out there for that, so why not to create another one?!
