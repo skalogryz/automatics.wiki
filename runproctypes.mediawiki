@@ -5,7 +5,7 @@ The idea is to let the process run to the end and collect the resulting informat
 The resulting information is available in TRunResult record. However it's expected that the "result" might be requested WHILE the process is still running.
 
 ==TRunResult==
-The structure provides the following fields
+The structure returns the status of the ran (or running) process
 * '''startTime''' - the time when the process was launched
 * '''endTime''' - the time when the processed finished execution. The field should be ignored, if IsRunning flag is set
 * '''runTimeMs''' - the total time the process was running. (if the process timed-out then time would be about or slightly over the timeout)
