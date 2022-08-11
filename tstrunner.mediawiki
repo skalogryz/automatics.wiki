@@ -28,3 +28,5 @@ Which is the list of test and the results.
 Obviously 1<>0 and thus the test2.tst is expected to Fail. (yet in the ideal world we would like all the tests to pass)
 
 Note that "-s-" specifies that there's no test subject used. Obviously neither test1.tst nor test2.tst use any applications.
+
+Syntax used for of these files is [[Plain Syntax]]
