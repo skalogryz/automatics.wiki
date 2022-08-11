@@ -22,12 +22,30 @@ The syntax should allow to
 * '''expect''' - the command followed by the pascal-syntax expression to evaluate the results of the tests.
 :* if the command is not present in the script, it's still executed but the results are set to the default result
 * '''echo''' - echos the specified value into the test run-logs
+===Expected Condition Evaluation===
+The condition to verify the result is done by '''expect''' command and it is using Pascal syntax.
+* identifier names are case-insensitive
+* strings are written in single quotes 
+* (use "=" to verify the quality, "and" and "or" for logical AND and OR)
+
+The following functions can be used in the expression:
+* FileExists(fn) - returns boolean value, if the specified file exists. (i.e. created by the test-subject application)
+* TextMatch(fn1,f2) - returns boolean value, of the text content of the files identical (line break symbols are ignored)
+* BinMatch(fn1, fn1) - returns boolean value, for the binary comparison of two specified files
+* PosInFile(substr, fn) - returns the integer offset of the substring in a certain file. -1 is returned if the substring has not been found.
+
+
 ===Examples===
  cd %subjdir%\files
  run test
  expect exitcode=0
 
+ run test.exe
+ expect fileexists('result.txt')
+
 ==Code==
 The parsing of the syntax is done at '''plainsyntaxtype''' unit.
 
-The actual execution is done '''plainsyntaxexec'''/
+The actual execution is done '''plainsyntaxexec'''.
+
+The build-in evaluation functions can be added at  '''plainsyntaxexeccond''', see '''RegisterExtraProc''' procedure
