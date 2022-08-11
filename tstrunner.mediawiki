@@ -25,4 +25,4 @@ produces the following result:
  info2.tst,/home/user/tests/test2.tst,C:\FPC_Laz\automatics\tstrunner\rtt\info2.tst,Fail
 Which is the list of test and the results.
 
-Obviously 1<>0 and thus the test2.tst is expected to Fail
+Obviously 1<>0 and thus the test2.tst is expected to Fail. (yet in the ideal world we would like all the tests to pass)
