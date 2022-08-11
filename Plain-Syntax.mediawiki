@@ -9,8 +9,10 @@ The syntax should allow to
 * The entire file is read line-by-line.
 * The command is expected to take one line
 :* If the command needs to take more than one line (i.e. for a better readability), it should end with "\" character (todo: add support for "^" for Windows)
+:* \ - is used to escape characters. \\ is replaced with the slash. (todo: update ^ escaping for windows compatibility)
 * parameters should be specified within percent sign character (%).
 :* doubled percent character is used to escape the actual character
+* slashes in the corresponding commands (i.e. '''cd''' or '''run''') at the recognized parameters would be changed to the system native slashes
 ===Commands===
 * '''cd''' - "change directory". it doesn't really change the directory, but rather specifies the start up directory for the next process to be ran
 * '''run''' - runs the specified process, gathering it's output . If the process cannot be ran (i.e. executable is missing) the entire script is halted and finished with '''unable to run''' test status.
