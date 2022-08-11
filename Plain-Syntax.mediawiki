@@ -21,6 +21,8 @@ The syntax should allow to
 :* the process would be terminated if runs longer than the specified time. This also terminates the execution of the entire script
 * '''expect''' - the command followed by the pascal-syntax expression to evaluate the results of the tests.
 :* if the command is not present in the script, it's still executed but the results are set to the default result
+:* if the command values to false, the entire script evaluation stops with '''fail''' status. 
+* '''failmsg''' - the message that should be presented as a reason for the failure, if the script is evaluated as '''fail'''
 * '''echo''' - echos the specified value into the test run-logs
 ===Expected Condition Evaluation===
 The condition to verify the result is done by '''expect''' command and it is using Pascal syntax.
