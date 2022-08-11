@@ -5,3 +5,13 @@ However, the functionality is EXTREMELY limited and there's no intention to have
 The syntax should allow to 
 * execute the external applications
 * preform the results assessments
+==Syntax==
+* The entire file is read line-by-line.
+* The command is expected to take one line
+:* If the command needs to take more than one line (i.e. for a better readability), it should end with "\" character (todo: add support for "^" for Windows)
+
+
+==Code==
+The parsing of the syntax is done at '''plainsyntaxtype''' unit.
+
+The actual execution is done '''plainsyntaxexec'''/
