@@ -1,0 +1,28 @@
+'''tstrunner''' is the command-line utility to preform batch of tests.
+
+The utility assumes that two pieces of the information is provided:
+* the test subject (the application to be tested)
+* the script OR the location where the script to be found. 
+The script defines the steps that needs to be taken (with the subject) and also how to verify the results.
+
+The product of '''tstrunner''' is the list of tests ran and their results.
+
+==Example==
+2 test script files:
+
+test1.tst
+ expect 1=1
+test2.tst
+ expect 1=0
+
+running '''tstrunner'' within the directory (or the parent directory) 
+ tstrunner -s- 
+produces the following result:
+ 2022-08-11 16:12:40:033
+ 
+ test,filename,result
+ info.tst,/home/user/tests/test1.tst,C:\FPC_Laz\automatics\tstrunner\rtt\info.tst,Success
+ info2.tst,/home/user/tests/test2.tst,C:\FPC_Laz\automatics\tstrunner\rtt\info2.tst,Fail
+Which is the list of test and the results.
+
+Obviously 1<>0 and thus the test2.tst is expected to Fail
