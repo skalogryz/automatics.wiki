@@ -15,7 +15,7 @@ test1.tst
 test2.tst
  expect 1=0
 
-running '''tstrunner'' within the directory (or the parent directory) 
+running '''tstrunner''' within the directory (or the parent directory) 
  tstrunner -s- 
 produces the following result:
  2022-08-11 16:12:40:033
@@ -26,3 +26,5 @@ produces the following result:
 Which is the list of test and the results.
 
 Obviously 1<>0 and thus the test2.tst is expected to Fail. (yet in the ideal world we would like all the tests to pass)
+
+Note that "-s-" specifies that there's no test subject used. Obviously neither test1.tst nor test2.tst use any applications.
