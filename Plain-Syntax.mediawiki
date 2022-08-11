@@ -1,0 +1,7 @@
+Plain syntax is supposed to be used as a basic scripting file. 
+It is intended to resemble the "native" system scripts (i.e. batch for Windows or sh for Unix systems)
+However, the functionality is EXTREMELY limited and there's no intention to have the full emulation of either scripts.
+
+The syntax should allow to 
+* execute the external applications
+* preform the results assessments
