@@ -14,6 +14,7 @@ The syntax should allow to
 :* doubled percent character is used to escape the actual character
 * slashes in the corresponding commands (i.e. '''cd''' or '''run''') at the recognized parameters would be changed to the system native slashes
 * commands are case-insensitive ('''cd''' = '''CD''' = '''cD'''). File paths are case-sensitive on respective file systems (Linux)  
+* the line starting with # or // symbols are considered to be comments are skipped entirely
 ===Commands===
 * '''cd''' - "change directory". it doesn't really change the directory, but rather specifies the start up directory for the next process to be ran
 * '''run''' - runs the specified process, gathering it's output . If the process cannot be ran (i.e. executable is missing) the entire script is halted and finished with '''unable to run''' test status.
