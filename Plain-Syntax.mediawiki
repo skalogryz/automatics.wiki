@@ -24,7 +24,9 @@ The syntax should allow to
 :* if the command is not present in the script, it's still executed but the results are set to the default result
 :* if the command values to false, the entire script evaluation stops with '''fail''' status. 
 * '''failmsg''' - the message that should be presented as a reason for the failure, if the script is evaluated as '''fail'''
-* '''echo''' - echos the specified value into the test run-logs
+* '''echo''' - echos the specified value into the test run-logs. '''tstrunner''' shows those echos, if "verbose" logging is specified
+ echo hello world
+
 * '''timeout''' - the command specifies the timeout for the following run commands to be used. 
 :* specifying '''never''' as the time - removes the time limit (not recommended)
 :* negative timeout amount is recognized as '''never'''
