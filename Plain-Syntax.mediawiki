@@ -19,7 +19,7 @@ The syntax should allow to
 * '''expect''' - the command followed by the pascal-syntax expression to evaluate the results of the tests.
 * '''echo''' - echos the specified value into the test run-logs
 ===Examples===
- cd 
+ cd %subjdir%\files
  run test
  expect exitcode=0
 
