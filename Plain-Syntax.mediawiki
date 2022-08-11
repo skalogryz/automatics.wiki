@@ -30,6 +30,17 @@ The syntax should allow to
 :* negative timeout amount is recognized as '''never'''
 :* the time unit can be specified with time command (if omitted, milliseconds are assumed). The following units are supported 's', 'ms', 'min' 
 :* not specifying any time or providing invalid time would reset the time out to the default value 
+ # timeout for 3 seconds, but set in milliseconds
+ timeout 3000
+ # timeout for 90 seconds
+ timeout 90s
+ # timeout for 90 seconds
+ timeout 1.5min
+ # timeout that doesn't expire
+ timeout never
+ # timeout that doesn't expire
+ timeout -1
+
 ===Expected Condition Evaluation===
 The condition to verify the result is done by '''expect''' command and it is using Pascal syntax.
 * identifier names are case-insensitive
