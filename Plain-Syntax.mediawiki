@@ -20,6 +20,7 @@ The syntax should allow to
 :* as a result the following global variable '''existcode''' ('''errorlevel''') is populated with the value returned from the process
 :* the process would be terminated if runs longer than the specified time. This also terminates the execution of the entire script
 * '''expect''' - the command followed by the pascal-syntax expression to evaluate the results of the tests.
+:* if the command is not present in the script, it's still executed but the results are set to the default result
 * '''echo''' - echos the specified value into the test run-logs
 ===Examples===
  cd %subjdir%\files
