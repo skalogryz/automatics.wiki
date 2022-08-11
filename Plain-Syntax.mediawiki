@@ -26,8 +26,9 @@ The syntax should allow to
 * '''echo''' - echos the specified value into the test run-logs
 * '''timeout''' - the command specifies the timeout for the following run commands to be used. 
 :* specifying '''never''' as the time - removes the time limit (not recommended)
+:* negative timeout amount is recognized as '''never'''
 :* the time unit can be specified with time command (if omitted, milliseconds are assumed). The following units are supported 's', 'ms', 'min' 
-
+:* not specifying any time or providing invalid time would reset the time out to the default value 
 ===Expected Condition Evaluation===
 The condition to verify the result is done by '''expect''' command and it is using Pascal syntax.
 * identifier names are case-insensitive
