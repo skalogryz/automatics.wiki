@@ -9,7 +9,19 @@ The syntax should allow to
 * The entire file is read line-by-line.
 * The command is expected to take one line
 :* If the command needs to take more than one line (i.e. for a better readability), it should end with "\" character (todo: add support for "^" for Windows)
-
+* parameters should be specified within percent sign character (%).
+:* doubled percent character is used to escape the actual character
+===Commands===
+* '''cd''' - "change directory". it doesn't really change the directory, but rather specifies the start up directory for the next process to be ran
+* '''run''' - runs the specified process, gathering it's output . If the process cannot be ran (i.e. executable is missing) the entire script is halted and finished with '''unable to run''' test status.
+:* as a result the following global variable '''existcode''' ('''errorlevel''') is populated with the value returned from the process
+:* the process would be terminated if runs longer than the specified time. This also terminates the execution of the entire script
+* '''expect''' - the command followed by the pascal-syntax expression to evaluate the results of the tests.
+* '''echo''' - echos the specified value into the test run-logs
+===Examples===
+ cd 
+ run test
+ expect exitcode=0
 
 ==Code==
 The parsing of the syntax is done at '''plainsyntaxtype''' unit.
