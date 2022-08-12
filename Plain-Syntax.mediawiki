@@ -50,10 +50,15 @@ The condition to verify the result is done by '''expect''' command and it is usi
 * (use "=" to verify the quality, "and" and "or" for logical AND and OR)
 
 The following functions can be used in the expression:
-* FileExists(fn) - returns boolean value, if the specified file exists. (i.e. created by the test-subject application)
-* TextMatch(fn1,f2) - returns boolean value, of the text content of the files identical (line break symbols are ignored)
-* BinMatch(fn1, fn1) - returns boolean value, for the binary comparison of two specified files
-* PosInFile(substr, fn) - returns the integer offset of the substring in a certain file. -1 is returned if the substring has not been found.
+* '''FileExists'''(fn) - returns boolean value, if the specified file exists. (i.e. created by the test-subject application)
+* '''TextMatch'''(fn1,fn2, flags) - returns boolean value, of the text content of the files identical (line break symbols are ignored)
+:* flags are the string identifying parameters of comparison. It can be an empty string. The following characters are recognized in the string
+::* '''i''' - perform case insensitive text comparison
+::* '''b''' - blank lines in the text should be ignored
+::* '''l''' - the white space characters on the "left" of the string should be removed
+::* '''r''' - the white space characters on the "right" of the string should be removed
+* '''BinMatch'''(fn1, fn1) - returns boolean value, for the binary comparison of two specified files
+* '''PosInFile'''(substr, fn) - returns the integer offset of the substring in a certain file. -1 is returned if the substring has not been found.
 
 
 ===Examples===
