@@ -78,6 +78,7 @@ The build-in evaluation functions can be added at  '''plainsyntaxexeccond''', se
 ==Limitations==
 The number of the script features are NOT supported in by plain script
 ===Windows Batch===
+* # at the beginning of the line is considered a comment. 
 ===Bash===
 * no command substitution for variables
 The follow in not supported
