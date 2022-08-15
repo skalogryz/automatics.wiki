@@ -75,3 +75,11 @@ The parsing of the syntax is done at '''plainsyntaxtype''' unit.
 The actual execution is done '''plainsyntaxexec'''.
 
 The build-in evaluation functions can be added at  '''plainsyntaxexeccond''', see '''RegisterExtraProc''' procedure
+==Limitations==
+The number of the script features are NOT supported in by plain script
+===Windows Batch==
+===Bash===
+* no command substitution for variables
+The follow in not supported
+ myvar=$(ls)
+* functions
