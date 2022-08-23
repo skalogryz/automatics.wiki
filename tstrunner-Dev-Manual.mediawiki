@@ -1,0 +1,3 @@
+Building
+* fpc
+* (optional) Lazarus-ide
