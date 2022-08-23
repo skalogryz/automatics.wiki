@@ -1,0 +1,5 @@
+:0. create the directory for testing scripts.
+:1. Fill out .tst (.tstsh, .tstbat) files. Save then into the directory
+:2. run tstrunner and specify the directory as a parameter OR just run tstrunner within the directory.
+
+
